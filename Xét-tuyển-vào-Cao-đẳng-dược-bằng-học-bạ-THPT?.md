@@ -1,6 +1,6 @@
 ## **Trường Cao đẳng y dược Pasteur TPHCM mã trường (CĐĐ 1301) thông báo tuyển sinh cao đẳng dược chính quy theo hình thức xét tuyển điều kiện tốt nghiệp THPT hoặc BTVH cho năm 2017.**
 
-Nhằm nâng cao chất lượng các dịch vụ Y tế, đáp ứng nhu cầu chăm sóc sức khỏe của người dân thì việc đào tạo dược sĩ có trình độ chuyên môn là viên cần được coi trọng. Năm 2017 [B]Trường Cao đẳng Y Dược Pasteur[/B] tiếp tục được giao nhiệm vụ đào tạo mã ngành Cao đẳng dược (mã ngành: 6720401).
+Nhằm nâng cao chất lượng các dịch vụ Y tế, đáp ứng nhu cầu chăm sóc sức khỏe của người dân thì việc đào tạo dược sĩ có trình độ chuyên môn là viên cần được coi trọng. Năm 2017 **Trường Cao đẳng Y Dược Pasteur** tiếp tục được giao nhiệm vụ đào tạo mã ngành Cao đẳng dược (mã ngành: 6720401).
 
 ![](http://caodangytetphcm.edu.vn/wp-content/uploads/2017/05/tuyen-sinh-cao-dang-duoc-tphcm-1.jpg)
 **Xét tuyển học bạ năm 2017**
